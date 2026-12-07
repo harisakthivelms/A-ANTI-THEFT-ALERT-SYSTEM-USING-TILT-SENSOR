@@ -52,7 +52,29 @@ The board is programmable using the Arduino IDE (Integrated Development Environm
 •	Save the Circuit: Click "Save" to keep your circuit design and code for future use.
 
 ## PROGRAM
+int ledPin=13;<br>
+int inPin=7;<br>
+void setup()<br>
+{<br>
+ Serial.begin(9600);<br>
+  pinMode(ledPin,OUTPUT);<br>
+  pinMode(inPin,INPUT);<br>
+}<br>
+void loop()<br>
+{<br>
+  int val=digitalRead(inPin);<br>
+  if(val==0)<br>
+  {<br>
+    digitalWrite(ledPin,HIGH);<br>
+  }<br>
+  else<br>
+  {<br>
+    digitalWrite(ledPin,LOW);<br>
+  }<br>
+}<br>
+
 ## OUTPUT
+<img width="482" height="272" alt="image" src="https://github.com/user-attachments/assets/f187f68d-91d6-418c-aaf2-8baa02aba34d" />
 
 
 ## Result: 
